@@ -146,7 +146,7 @@ const PaymentForm = () => {
         </div>
         <div className='conteiner-descricao'>
           <div className='conteiner-label'>
-            <label>Descrição (opcional)</label>
+            <label>Descrição</label>
           </div>
           <textarea
             value={description}
